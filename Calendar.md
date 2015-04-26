@@ -24,3 +24,8 @@ A user can edit an event by click on the event and clicking edit.
 This will populate the modal.  The user then can change the information on the modal and save the event.
 
 ![](https://github.com/TheLoons/SportIM-web/raw/master/wiki/editEvent.png)
+
+# Create Tournament
+
+Users can create a tournament through the create Tournament and selecting the type of tournament they want.
+![](https://github.com/TheLoons/SportIM-web/raw/master/wiki/createTournament.png)
