@@ -4,6 +4,7 @@
 - Games, Events And Tournaments
     - [Calendar](Calendar)
     - [Tracking Stats](Tracking Stats)
+    - [Bracket](Bracket)
 - Management
     - [League Administration](League Administration)
     - [Team Management](Team Management)
