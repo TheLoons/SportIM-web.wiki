@@ -19,7 +19,7 @@ A user can create an event by either clicking on the calendar itself or through 
 
 A user can edit an event by click on the event and clicking edit.  
 
-![](https://github.com/TheLoons/SportIM-web/raw/master/wiki/editClick.png)
+![](https://github.com/TheLoons/SportIM-web/raw/master/wiki/eventClick.png)
 
 This will populate the modal.  The user then can change the information on the modal and save the event.
 
