@@ -1,5 +1,8 @@
 # Welcome to the SportIM-web wiki!
 
+### User Guide
+[User Guide](User Guide)
+
 ### Issues
 Issues are stored in github:
 [https://github.com/TheLoons/SportIM-web/issues](https://github.com/TheLoons/SportIM-web/issues)
