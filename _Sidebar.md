@@ -1,7 +1,6 @@
 ### Table Of Contents
 - [Logging In](Logging In)
 - [Settings](Settings)
-- [Home](Home)
 - Games, Events And Tournaments
     - [Calendar](Calendar)
     - [Tracking Stats](Tracking Stats)
