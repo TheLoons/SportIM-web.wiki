@@ -1,11 +1,13 @@
 ### Table Of Contents
 - [Logging In](Logging In)
 - [Settings](Settings)
+- [Home](Home)
 - Games, Events And Tournaments
     - [Calendar](Calendar)
     - [Tracking Stats](Tracking Stats)
     - [Bracket](Bracket)
     - [Round Robin](Round Robin)
+    - [Edit Event](Edit Event)
 - Management
     - [League Administration](League Administration)
     - [Team Management](Team Management)
