@@ -1,6 +1,6 @@
 # Round Robin
 
-This is the Round Robin Tournament page.
+Users can get to the round robin page through the calendar page.  They can select "New Tournament" and select Round Robin which will take them to the Round Robin page listed below. 
 
 ![](https://github.com/TheLoons/SportIM-web/raw/master/wiki/roundrobin.png)
 
