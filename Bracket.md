@@ -1,14 +1,14 @@
 # Bracket
 
 
-This is the bracket screen.
+Users can create brackets through the bracket page.  To get to the bracket page simply go to the calendar page and click new tournament.  After you have selected bracket you will be directed to this page. 
 
 
 ![](https://github.com/TheLoons/SportIM-web/raw/master/wiki/bracket.png)
 
 
 
-Users can select a league to create a bracket for.  
+After on the Bracket Page Users can select a league to create a bracket for which will populate the teams for the bracket.  
 
 ![](https://github.com/TheLoons/SportIM-web/raw/master/wiki/bracketLeague.png)
 
