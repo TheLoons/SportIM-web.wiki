@@ -6,7 +6,7 @@
     - [Tracking Stats](Tracking Stats)
     - [Bracket](Bracket)
     - [Round Robin](Round Robin)
-    - [Edit Event](Edit Event)
+    - [Edit Event](Event Edit)
 - Management
     - [League Administration](League Administration)
     - [Team Management](Team Management)
