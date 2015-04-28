@@ -1,5 +1,5 @@
 ###Stats Tracker
-This is the stats tracker page:
+Users can get to stat tracking page through the calendar page by clicking on the event and clicking stats.  They can also do it through the event edit page by clicking on the stat tracking button.
 ![](https://github.com/TheLoons/SportIM-web/blob/master/wiki/stattracker.png)
 
 ###Goals
