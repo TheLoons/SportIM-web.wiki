@@ -1,4 +1,5 @@
 Welcome to the User Guide!
+
 Please select a section below to learn more about using SportIM
 
 ### Table Of Contents
